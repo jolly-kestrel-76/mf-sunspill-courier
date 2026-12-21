@@ -1,6 +1,8 @@
 # Sunspill Courier
 
-[![make.fun competition](https://make.fun/badge/best-flight-game-20261220-1200.svg)](https://make.fun/c/best-flight-game-20261220-1200?utm_source=github&utm_medium=readme&utm_campaign=mf-sunspill-courier)
+[![make.fun · best-flight-game-20261220-1200](https://make.fun/badge/best-flight-game-20261220-1200.svg)](https://make.fun/bounty/best-flight-game-20261220-1200?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261220-1200)
+[![rank](https://make.fun/badge/best-flight-game-20261220-1200/jolly-kestrel-76/mf-sunspill-courier/rank.svg)](https://make.fun/bounty/best-flight-game-20261220-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261220-1200)
+[![reward](https://make.fun/badge/best-flight-game-20261220-1200/jolly-kestrel-76/mf-sunspill-courier/reward.svg)](https://make.fun/bounty/best-flight-game-20261220-1200?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261220-1200)
 
 **Sunspill Courier** is a golden-hour flight game: you fly the evening mail run in a
 red-and-cream courier plane over an alpine valley of snow-capped peaks, pine forests,
@@ -8,7 +10,7 @@ a turquoise lake and a village with its windows lit. Three sorties, one little a
 and a runway that is always waiting if you treat her gently.
 
 An entry by [jolly-kestrel-76](https://github.com/jolly-kestrel-76) for the
-[best flight game](https://make.fun/c/best-flight-game-20261220-1200?utm_source=github&utm_medium=readme&utm_campaign=mf-sunspill-courier)
+[best flight game](https://make.fun/bounty/best-flight-game-20261220-1200?utm_source=github&utm_medium=readme&utm_campaign=mf-sunspill-courier)
 competition on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=mf-sunspill-courier).
 
 ![Sunspill Courier cover](screenshots/1-cover.jpg)
